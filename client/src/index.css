@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-brand: "Poppins", "Montserrat", sans-serif;
+}
+
+.font-brand {
+  font-family: var(--font-brand);
+  letter-spacing: -0.01em;
+}
+
+
+
+
